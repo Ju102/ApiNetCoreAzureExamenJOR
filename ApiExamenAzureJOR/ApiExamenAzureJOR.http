@@ -1,0 +1,6 @@
+@ApiExamenAzureJOR_HostAddress = http://localhost:5277
+
+GET {{ApiExamenAzureJOR_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
